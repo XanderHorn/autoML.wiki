@@ -13,6 +13,15 @@ Please take a moment and consider contributing to the future development and sup
 
 **PayPal:** https://www.paypal.me/XanderHorn
 
+# Installation
+
+```
+library(devtools)
+install_github("XanderHorn/autoML")
+```
+
+Some users might experience issues when installing via github, please see this link for a potential fix: https://github.com/r-lib/devtools/issues/1900
+
 # Library overview
 
 Welcome to the Wiki of autoML. Whilst the library consists of a number of functions there are a few functions which are intended to be used the most:

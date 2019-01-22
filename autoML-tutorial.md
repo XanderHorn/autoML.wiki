@@ -29,6 +29,8 @@ Note that I limit the models to only train XgBoost and RandomForest models on a 
 
 Also note that the ID feature has been specified, this will trigger `autoML` to use that feature to search for any duplicate observations and remove them accordingly.
 
+If no target feature is specified both `autoML` and `autoLearn` will run in unsupervised mode. The number of clusters are searched for automatically by optimising a performance metric, but the number of clusters can also be specified in the function.
+
 ```
 res <- autoML(train = full,
               target = "binary",

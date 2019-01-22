@@ -50,4 +50,4 @@ After `autoPreProcess` completed, the dimensions of the dataset changed consider
 [1] 378661    109
 ```
 
-The function created a bunch of new features from the original dataset, granted not all might be useful but when combined with `autoLearn` a few "golden" features might appear.
+The function created a bunch of new features from the original dataset, granted not all might be useful but when combined with `autoLearn` a few "golden" features might appear. A total of 94 additional features were created.

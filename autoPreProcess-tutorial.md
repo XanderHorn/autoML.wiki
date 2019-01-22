@@ -20,6 +20,15 @@ full <- fread("ks-projects-201801.csv",
 
 After reading in the data and loading the required libraries, the dataset can now be quickly prepared for analysis and modelling.
 
+Before running `autoPreProcess` let's investigate the dimensions of the dataset.
+
+```
+dim(full)
+
+> dim(full)
+[1] 378661     15
+```
+
 ```
 res <- autoPreProcess(train = full,
                       id = "ID",
@@ -28,3 +37,11 @@ res <- autoPreProcess(train = full,
 ```
 
 Note that I did not specify a target feature in the code above, when a target feature is specified, that feature is kept unchanged throughout the entire `autoPreProcess` process.
+
+After `autoPreProcess` completed, the dimensions of the dataset changed considerably:
+```
+> dim(res$data)
+[1] 378661    109
+```
+
+The function created a bunch of new features from the original dataset, granted not all might be useful but when combined with `autoLearn` a few "golden" features might appear.

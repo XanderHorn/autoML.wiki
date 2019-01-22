@@ -62,6 +62,7 @@ This library aims to automate various aspects of the traditional machine learnin
     6. Numerical feature transformations i.e. square root transformation
     7. Numerical feature interactions i.e. x1 / x2
     8. Unsupervised feature creation using k-means clustering
+    9. Feature scaling
 * Model training
     1. Automated target generation i.e. regression, unsupervised learning
     2. Automated test and validation set creation

@@ -23,7 +23,7 @@ full$binary <- ifelse(full$state %in% c("canceled","failed","suspended","undefin
 full$state <- NULL
 ```
 
-Now that we have created a target and dropped the feature that we used to create the target we can utilise `autoML`. I do not create a train and test set as the function will automatically create those. 
+Now that we have created a target and dropped the feature that we used to create the target we can utilise `autoML`. I do not create a train and test set as the function will automatically create those, however a pre-created testing and training set can also be fed into the function.
 
 Note that I limit the models to only train XgBoost and RandomForest models on a reduced training mode. The reduced training mode will only use the top N features identified by a different RandomForest model.
 

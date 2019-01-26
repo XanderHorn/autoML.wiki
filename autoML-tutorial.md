@@ -65,7 +65,7 @@ The results are saved in an object called `res` which is a list containing multi
   5. ProductionCode - Code frame object specific to the model 
   6. modelPlots - plots generated during training of models, varying dependent on problem type
   7. modelInterpretability - a list of plots that is generated when `modelInterpretability` is set to TRUE
-* results - a results frame showing the performance of different models
+* result - a results frame showing the performance of different models
 
 To navigate the returned list to the feature importance plot of the random forest model, see the example below:
 ```

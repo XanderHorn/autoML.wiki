@@ -4,7 +4,7 @@ We will be using the `ks-projects-201801.csv` Kickstarter dataset off of www.kag
 
 `autoPreProcess` can to a degree be used for general quick cleaning of data for reporting and analysis when all feature engineering and some cleaning functions are turned off, but it is not it's intended use.
 
-# Code
+# Project Setup
 ```
 library(data.table)
 library(autoML)
@@ -28,7 +28,7 @@ dim(full)
 > dim(full)
 [1] 378661     15
 ```
-
+# autoPreProcess
 ```
 res <- autoPreProcess(train = full,
                       id = "ID",
@@ -36,7 +36,7 @@ res <- autoPreProcess(train = full,
 
 ```
 
-Note that I did not specify a target feature in the code above, when a target feature is specified, that feature is kept unchanged throughout the entire `autoPreProcess` process.
+Note that I did not specify a target feature in the code above, when a target feature is specified, that feature is kept unchanged throughout the entire `autoPreProcess` process else all features in the dataset will be cleaned and engineered.
 
 # Objects returned from function
 

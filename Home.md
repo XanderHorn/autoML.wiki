@@ -36,6 +36,8 @@ This function is a wrapper of `autoPreProcess`, `autoLearn` and `autoInterpret`,
 
 The function will return the final training set, all models that were trained as well as the results table comparing all trained models.
 
+Because `autoML ` utilities the brilliant `mlr` library, all the models trained are `mlr` model objects, meaning that all of the functionality in `mlr` can be applied to the models produced in `autoML `
+
 ### autoPreProcess - Automated feature engineering and data cleaning
 
 This function will clean your data set and perform various methods of feature engineering on the data. Various settings can be set to the user's wish to control how much cleaning and feature engineering will take place. The function also produces a `preProcess` function, which can be used to re-create all the steps that the function took during execution. 
@@ -46,7 +48,7 @@ The intention of the code produced is not that it is used, but rather that it is
 
 `autoLearn` will automate the process of model training, model validation, parameter tuning, target creation and target experimentation. Various settings can be configured ranging from tuning methods, training modes to the models that should be trained on the data. When output from `autoPreProcess` is provided to `autoLearn`, each model will return a production function, unique to that model.
 
-All models trained in `autoLearn` are `mlr` model objects.
+Because `autoLearn` utilities the brilliant `mlr` library, all the models trained are `mlr` model objects, meaning that all of the functionality in `mlr` can be applied to the models produced in `autoLearn`
 
 ### autoInterpret - Automated model interpretability methods
 

@@ -58,7 +58,7 @@ To navigate the returned list to the feature importance plot of the random fores
 res$trainedModels$RandomForest_reduced$modelInterpretability$featureImportance
 ```
 
-Because I toggled `modelInterpretability` to TRUE, all models that are trained will contain a list of interpretability plots.
+Because I toggled `modelInterpretability` to `TRUE`, all models that are trained will contain a list of interpretability plots.
 
 Now that all models have been trained and the results have been interpreted, the final model's code can be saved to create the production prediction function.
 

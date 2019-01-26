@@ -2,7 +2,7 @@
 
 We will be using the `ks-projects-201801.csv` Kickstarter dataset off of www.kaggle.com (https://www.kaggle.com/kemical/kickstarter-projects) to demonstrate the functionality of `autoML`
 
-# Code
+# Project setup
 ```
 library(data.table)
 library(autoML)
@@ -18,6 +18,7 @@ full <- fread("ks-projects-201801.csv",
 
 After reading in the data and loading the required libraries, a binary target will be created for this tutorial.
 
+# Temporary target creation
 ```
 full$binary <- ifelse(full$state %in% c("canceled","failed","suspended","undefined"), 0, 1)
 full$state <- NULL
@@ -25,12 +26,7 @@ full$state <- NULL
 
 Now that we have created a target and dropped the feature that we used to create the target we can utilise `autoML`. I do not create a train and test set as the function will automatically create those, however a pre-created testing and training set can also be fed into the function.
 
-Note that I limit the models to only train XgBoost and RandomForest models on a reduced training mode. The reduced training mode will only use the top N features identified by a different RandomForest model.
-
-Also note that the ID feature has been specified, this will trigger `autoML` to use that feature to search for any duplicate observations and remove them accordingly.
-
-If no target feature is specified both `autoML` and `autoLearn` will run in unsupervised mode. The number of clusters are searched for automatically by optimising a performance metric, but the number of clusters can also be specified in the function.
-
+# autoML
 ```
 res <- autoML(train = full,
               target = "binary",
@@ -39,6 +35,17 @@ res <- autoML(train = full,
               models = c("xgboost","randomforest"),
               modelInterpretability = TRUE)
 ```
+
+Note that I limit the models to only train XgBoost and RandomForest models on a reduced training mode. The reduced training mode will only use the top N features identified by a different RandomForest model.
+
+Also note that the ID feature has been specified, this will trigger `autoML` to use that feature to search for any duplicate observations and remove them accordingly.
+
+If no target feature is specified both `autoML` and `autoLearn` will run in unsupervised mode. The number of clusters are searched for automatically by optimising a performance metric, but the number of clusters can also be specified in the function.
+
+# autoML results summary
+```
+```
+
 # Objects returned from the function
 
 The results are saved in an object called `res` which is a list containing multiple other objects:

@@ -22,6 +22,10 @@ install_github("XanderHorn/autoML")
 
 Some users might experience issues when installing via github, please see this link for a potential fix: https://github.com/r-lib/devtools/issues/1900
 
+# Note on parallelization 
+
+`autoML` uses a parallel back end as default, this unfortunately means that `autoLearn` will never produce the exact same models when you run `autoLearn` or `autoML` (wrapper of `autoLearn`) multiple times on the same dataset. This does not effect predictions.
+
 # Library overview
 
 Welcome to the Wiki of autoML. Whilst the library consists of a number of functions there are a few functions which are intended to be used the most:

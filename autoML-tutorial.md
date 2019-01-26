@@ -88,6 +88,17 @@ saveCode(codeFrame = res$trainedModels$XgBoost_reduced$ProductionCode,
 
 The code snippet above will thus produce the production prediction function specifically for the reduced XgBoost model.
 
+# Generating predictions
+
+By default the function name of code generated is `predict_autoML`. We will now use this function to create predictions for the first 100 observations in the original dataset. It is important to note, that you have to provide the original dataset or a new dataset that will have the original features as what was initially provided to `autoPreProcess` or `autoML`
+
+```
+source("XgBoost_KickStarter_Prod.R")
+
+preds <- predict_autoML(trainedModel = models$trainedModels$XgBoost_reduced$model,
+                        x = full[1:100,])
+```
+
 # Console output
 
 ```

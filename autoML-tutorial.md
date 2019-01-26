@@ -39,10 +39,11 @@ res <- autoML(train = full,
               models = c("xgboost","randomforest"),
               modelInterpretability = TRUE)
 ```
+# Objects returned from the function
 
 The results are saved in an object called `res` which is a list containing multiple other objects:
 
-* data - data set on which the models were trained after `autoPreProcess` was run
+* data - dataset on which the models were trained after `autoPreProcess` was run
 * trainedModels - a list of objects ordered by model name
   1. model - model object used for prediction
   2. tuneData - tuning data for analysis
@@ -60,6 +61,7 @@ res$trainedModels$RandomForest_reduced$modelInterpretability$featureImportance
 
 Because I toggled `modelInterpretability` to `TRUE`, all models that are trained will contain a list of interpretability plots.
 
+# Producing model specific production code
 Now that all models have been trained and the results have been interpreted, the final model's code can be saved to create the production prediction function.
 
 ```

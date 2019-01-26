@@ -38,10 +38,10 @@ res <- autoPreProcess(train = full,
 
 Note that I did not specify a target feature in the code above, when a target feature is specified, that feature is kept unchanged throughout the entire `autoPreProcess` process.
 
-`autoPreProcess` also returns a list of items:
+# Objects returned from function
 
 * data - Cleaned and engineered dataset
-* dataSummary - Exploratory data analysis frame, great for understanding the dataset
+* dataSummary - Exploratory data analysis frame, great for understanding the dataset. Can be passed as an additional parameter in `autoLearn` as  `edaFrame`
 * code - Pre-processing function to be used in conjunction with `autoLearn`
 
 After `autoPreProcess` completed, the dimensions of the dataset changed considerably:

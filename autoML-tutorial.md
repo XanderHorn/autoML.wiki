@@ -44,7 +44,13 @@ If no target feature is specified both `autoML` and `autoLearn` will run in unsu
 
 # autoML results summary
 ```
+res$result
+          Model Metric TrainMode  Train Validation Resamples ResamplesStDev   Test OverfitIndex
+9  RandomForest    auc   reduced 0.9985     0.9911        NA             NA 0.9934       0.0074
+10      XgBoost    auc   reduced 0.9942     0.9907        NA             NA 0.9933       0.0035
 ```
+
+`autoML` returns a summary table of model performance, it also states percentage wise how badly the model over fitted on the training set compared to the validation set.
 
 # Objects returned from the function
 

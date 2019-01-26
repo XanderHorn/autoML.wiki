@@ -85,9 +85,10 @@ This library aims to automate various aspects of the traditional machine learnin
     4. Tuning of models i.e. random search
     5. Different training targets i.e. balanced vs original vs reduced features
     6. Optimisation of various performance metrics i.e. auc, brier
-    7. Training plots i.e. learning curve, threshold 
+    7. Training plots i.e. learning curve, threshold, calibration etc.
     8. Parallel processing / multicore processing
     9. Various models included i.e. xgboost, lasso, knn
+    10. Probability cutoffs included for classification models
 * Model interpretation
     1. Partial dependence plots
     2. Feature importance plots

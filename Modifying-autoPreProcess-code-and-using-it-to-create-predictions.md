@@ -61,6 +61,7 @@ saveCode(codeFrame = code,
 source("XgBoost_Top10.R")
 ```
 
+# Predictions
 By default the function name of code generated is `predict_autoML`. We will now use this function to create predictions for the first 100 observations in the original dataset. It is important to note, that you have to provide the original dataset or a new dataset that will have the original features as what was initially provided to `autoPreProcess`
 
 ```

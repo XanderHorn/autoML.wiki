@@ -17,6 +17,8 @@ $cluster
 [1] "kmeans" "cmeans" "em"
 ```
 
+Note that when specifying a specific model, the library is not case sensitive, meaning you can reference `XgBoost` in anyway you want i.e. `Xgboost`, `xgboost`, `XgBoOst` etc.
+
 For a complete list of performance measure supported in autoML and autoLearn, run the following code:
 
 ```
@@ -35,6 +37,7 @@ $regression
 $cluster
 [1] "db"         "dunn"       "silhouette" "fstat"     
 ```
+Note that when specifying a specific performance metic, the library is not case sensitive, meaning you can reference `logloss` in anyway you want i.e. `LogLoss`, `logloss`, `LoGlOsS` etc.
 
 ## Using the available learners and metrics in the respective functions
 

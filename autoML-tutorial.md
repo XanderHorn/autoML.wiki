@@ -40,7 +40,7 @@ Note that I limit the models to only train XgBoost and RandomForest models on a 
 
 Also note that the ID feature has been specified, this will trigger `autoML` to use that feature to search for any duplicate observations and remove them accordingly.
 
-If no target feature is specified both `autoML` and `autoLearn` will run in unsupervised mode. The number of clusters are searched for automatically by optimising a performance metric, but the number of clusters can also be specified in the function.
+If no target feature is specified both `autoML` and `autoLearn` will run in unsupervised mode. The number of clusters are searched for automatically by optimizing a performance metric, but the number of clusters can also be specified in the function.
 
 # autoML results summary
 ```
@@ -50,7 +50,7 @@ res$result
 10      XgBoost    auc   reduced 0.9942     0.9907        NA             NA 0.9933       0.0035
 ```
 
-`autoML` returns a summary table of model performance, it also states percentage wise how badly the model over fitted on the training set compared to the validation set.
+`autoML` returns a summary table of model performance, it also states percentage wise how badly the model over fitted on the training set compared to the validation set. Note that the resampling performance statistics are missing, that is due to the fact that I did not toggle `performResampling` to `TRUE`. When this parameter is set to TRUE either K-fold cross validation or bootstrapped resampling will be used to asses model performance. 
 
 # Objects returned from the function
 

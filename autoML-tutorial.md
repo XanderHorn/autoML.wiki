@@ -69,6 +69,9 @@ The results are saved in an object called `res` which is a list containing multi
 
 To navigate the returned list to the feature importance plot of the random forest model, see the example below:
 ```
+names(res)
+[1] "data"          "trainedModels" "result"
+
 res$trainedModels$RandomForest_reduced$modelInterpretability$featureImportance
 ```
 
@@ -82,6 +85,8 @@ saveCode(codeFrame = res$trainedModels$XgBoost_reduced$ProductionCode,
          filename = "XgBoost_KickStarter_Prod",
          path = getwd())
 ```
+
+The code snippet above will thus produce the production prediction function specifically for the reduced XgBoost model.
 
 # Console output
 

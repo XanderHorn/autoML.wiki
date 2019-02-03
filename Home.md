@@ -5,6 +5,8 @@ Welcome to the Wiki of autoML, we do hope you enjoy your time here!
 
 Whilst you are here, consider checking out my other library `autoEDA` here: https://github.com/XanderHorn/autoEDA
 
+Note that `autoML` is a work in progress.
+
 # Support my work
 
 Please take a moment and consider contributing to the future development and support of `autoML`, `autoEDA` and any future work by checking out my Paypal and Patreon accounts.
